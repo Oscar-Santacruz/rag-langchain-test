@@ -1,0 +1,15 @@
+# Entorno virtual de Python
+/venv/
+
+# Archivos de entorno con secretos
+.env
+
+# Archivos de caché y compilados de Python
+__pycache__/
+*.pyc
+
+# Directorio de datos (PDFs)
+/data/
+
+# Directorio de la base de datos vectorial persistente
+/db/
